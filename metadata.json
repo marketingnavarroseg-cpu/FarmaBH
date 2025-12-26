@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FarmaBH - Comparador de Preços",
+  "description": "Um aplicativo moderno para pesquisar e comparar preços de medicamentos nas principais farmácias de Belo Horizonte, utilizando a inteligência do Gemini para encontrar as melhores ofertas em tempo real.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
